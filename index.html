@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="bg-[#EDE7E3] text-white font-medium">
+    <section>
+        <nav class="bg-[#C38E70] p-2.5">
+            <p  class="bg-[#774936] p-2.5 max-w-fit rounded-md text-3xl">Cheese!</p>
+        </nav>
+    </section>
+
+    <main class="p-5 flex flex-col gap-3.5 md:px-38 lg:flex lg:px-88 mb-20">
+        <div>
+            <video id="camerafeed" autoplay class="w-full rounded-md"></video>
+        </div>
+        <div id="output"  class="bg-[#774936] p-2.5 rounded-md wrap-break-word whitespace-normal">Click and say "Cheese!"</div>
+        <button type="button" id="speakBtn" class="bg-[#774936] p-2.5 rounded-md">Click to speak</button>
+        <canvas id="image" class="w-full rounded-md"></canvas>
+    </main>
+
+    <footer class="bg-[#C38E70] p-2.5">
+        <div>
+            <p  class="bg-[#774936] p-2.5 max-w-fit rounded-md text-3xl">Cheese!</p>
+        </div>
+    </footer>
+
+   
+    <script src="main.js"></script>
+</body>
+</html>
